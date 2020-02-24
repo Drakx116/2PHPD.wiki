@@ -1,4 +1,5 @@
-Fichier db.php, à la racine du projet.
+## Connexion à la base de données
+> 
 
 ```
 <?php
